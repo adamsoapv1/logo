@@ -1,0 +1,5 @@
+[2025-01-15 10:30:45] 192.168.1.100 - "POST /api/users/create HTTP/1.1" 500 1234 "Database connection timeout"
+[2025-01-15 10:31:20] 192.168.1.101 - "GET /api/orders/list HTTP/1.1" 503 567 "Service temporarily unavailable"
+[2025-01-15 10:32:15] 192.168.1.102 - "PUT /api/products/update/42 HTTP/1.1" 500 890 "Unexpected token in JSON"
+[2025-01-15 10:33:00] 192.168.1.103 - "GET /api/health HTTP/1.1" 200 45 "Health check OK"
+[2025-01-15 10:34:45] 192.168.1.104 - "POST /api/payments/process HTTP/1.1" 500 2345 "Payment gateway error"

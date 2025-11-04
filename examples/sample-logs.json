@@ -1,0 +1,55 @@
+[
+  {
+    "timestamp": "2025-01-15T10:30:45.123Z",
+    "level": "error",
+    "status": 500,
+    "method": "POST",
+    "url": "/api/users/create",
+    "message": "Database connection timeout",
+    "stack": "Error: Connection timeout\n    at Database.connect (/app/db.js:45:10)\n    at UserController.create (/app/controllers/user.js:23:5)",
+    "userId": "user_12345",
+    "requestId": "req-abc-123",
+    "ip": "192.168.1.100"
+  },
+  {
+    "timestamp": "2025-01-15T10:31:20.456Z",
+    "level": "error",
+    "status": 503,
+    "method": "GET",
+    "url": "/api/orders/list",
+    "message": "Service temporarily unavailable",
+    "requestId": "req-def-456",
+    "ip": "192.168.1.101"
+  },
+  {
+    "timestamp": "2025-01-15T10:32:15.789Z",
+    "level": "error",
+    "status": 500,
+    "method": "PUT",
+    "url": "/api/products/update/42",
+    "message": "Unexpected token in JSON at position 123",
+    "stack": "SyntaxError: Unexpected token < in JSON at position 123\n    at JSON.parse (<anonymous>)\n    at parseBody (/app/middleware/parser.js:12:18)",
+    "requestId": "req-ghi-789",
+    "ip": "192.168.1.102"
+  },
+  {
+    "timestamp": "2025-01-15T10:33:00.111Z",
+    "level": "info",
+    "status": 200,
+    "method": "GET",
+    "url": "/api/health",
+    "message": "Health check OK",
+    "requestId": "req-jkl-012"
+  },
+  {
+    "timestamp": "2025-01-15T10:34:45.222Z",
+    "level": "error",
+    "status": 500,
+    "method": "POST",
+    "url": "/api/payments/process",
+    "message": "Payment gateway error: Transaction failed",
+    "userId": "user_67890",
+    "requestId": "req-mno-345",
+    "ip": "192.168.1.103"
+  }
+]
